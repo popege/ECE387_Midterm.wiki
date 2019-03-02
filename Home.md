@@ -30,7 +30,7 @@ Under the keypad's surface lies a grid of circuits. Each of the circuits are bro
 
 **Information about the code**
 
-The .ino file included in this repository shows a layout I used to create a simple security lock application using the keypad, a 16x2 LCD display, some LEDs, and an Arduino microcontroller. There is an included [library](https://www.arduinolibraries.info/libraries/keypad):  which handles the pins and polling the rows and columns to determine which button was pressed. If you wish to build this system yourself, I have included a [schematic](https://github.com/popege/ECE387_Midterm/blob/master/Keypad%20Schematic.png)  showcasing the design of my application, as well as a sample [picture](https://github.com/popege/ECE387_Midterm/blob/master/Keypad_Actual.jpeg) of how mine looked.
+The .ino file included in this repository shows a layout I used to create a simple security lock application using the keypad, a 16x2 LCD display, some LEDs, and an Arduino microcontroller. There is an included [library](https://www.arduinolibraries.info/libraries/keypad)  which handles the pins and polling the rows and columns to determine which button was pressed. If you wish to build this system yourself, I have included a [schematic](https://github.com/popege/ECE387_Midterm/blob/master/Keypad%20Schematic.png)  showcasing the design of my application, as well as a sample [picture](https://github.com/popege/ECE387_Midterm/blob/master/Keypad_Actual.jpeg) of how mine looked.
 
 In addition, I have included a [video](https://www.youtube.com/watch?v=g9EtRbRmWvQ&feature=youtu.be) showing how mine works.
 
