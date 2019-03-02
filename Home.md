@@ -11,8 +11,26 @@ The main goal of this repository is to showcase the application of a keypad for 
 A keypad or keyboard is one of the most basic forms of input used since the first computers were being used by the general population. Put simply, it is a piece of equipment composed of an arrangement of keys used as electronic switches to send information to a computer. Most computers have an integrated circuit known as a "keyboard controller" which is solely responsible for processing data inputted from the keyboard before sending it to the operating system. The computer will usually check to see if the input is a system level command, or simply a command directed at the operating system. While it is responsible to sending information to a computer/microcontroller, it does not receive anything back. 
 
 
-Here is the general layout of a keypad
+Here is the general layout of a 4x4 matrix keypad:
 
-![](http://www.circuitbasics.com/wp-content/uploads/2017/05/How-to-Set-Up-a-Keypad-on-an-Arduino-Back-Side-of-Keypad-610x718.jpg)
+
+![](http://www.circuitbasics.com/wp-content/uploads/2017/05/Arduino-Keypad-Tutorial-4X4-Keypad-Schematic-610x494.png)
+
+
+
+Under the keypad's surface lies a grid of circuits. Each of the circuits are broken below a certain key. When a key is pressed, a circuit is completed, allowing a small amount of current to flow through the corresponding row and column pins connected to a computer/microcontroller. There are 4 steps required for this to work.
+1.) When no pins are pressed at first, the column pins are held at HIGH, and the row pins are held at LOW.
+
+2.) When a button is pressed, the column pin will be pulled to LOW, because the current from the HIGH state column will move to the pin at LOW. 
+
+3.) At this point the Arduino will now know which column the button is in, because its output is now LOW. Since it must find the row now, it will switch each row pin to HIGH to detect which row's current flows back to a column to return a column to HIGH. 
+
+4.) When the column pin goes HIGH again, the Arduino detects which row's current flowed to the corresponding column. Now that the Arduino knows which row and column are in the HIGH state, it also knows which button was pressed.
+
+**Information about the code**
+
+The .ino file included in this repository shows a layout I used to create a simple security lock application using the keypad, a 16x2 LCD display, some LEDs, and an Arduino microcontroller. There is an included [library](https://www.arduinolibraries.info/libraries/keypad):
+
+
 
 
