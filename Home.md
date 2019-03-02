@@ -32,7 +32,7 @@ Under the keypad's surface lies a grid of circuits. Each of the circuits are bro
 
 The .ino file included in this repository shows a layout I used to create a simple security lock application using the keypad, a 16x2 LCD display, some LEDs, and an Arduino microcontroller. There is an included [library](https://www.arduinolibraries.info/libraries/keypad):
 
-![](file:///Users/gregpope/Desktop/Screen%20Shot%202019-03-02%20at%202.22.29%20AM.png)
+
 
 
 
