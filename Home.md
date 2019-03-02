@@ -30,41 +30,12 @@ Under the keypad's surface lies a grid of circuits. Each of the circuits are bro
 
 **Information about the code**
 
-The .ino file included in this repository shows a layout I used to create a simple security lock application using the keypad, a 16x2 LCD display, some LEDs, and an Arduino microcontroller. There is an included [library](https://www.arduinolibraries.info/libraries/keypad):  which handles the pins and polling the rows and columns to determine which button was pressed.
+The .ino file included in this repository shows a layout I used to create a simple security lock application using the keypad, a 16x2 LCD display, some LEDs, and an Arduino microcontroller. There is an included [library](https://www.arduinolibraries.info/libraries/keypad):  which handles the pins and polling the rows and columns to determine which button was pressed. If you wish to build this system yourself, I have included a 
 
 
-`#include <Keypad.h>
-#include <LiquidCrystal.h>
-
-#define greenLED 1
-#define redLED 13
-
-char password [4]= {'8', '3', 'E', '4'}; //initializing password
-char keypadPW[4]; //password applied to keypad
-int position = 0; //keypad position
-
-const byte ROWS = 4; //rows and columns for keypad
-const byte COLS = 4;
-int passwordcount = 9; //beginning index on LCD to print inputted password characters
-
-char keys[ROWS][COLS] = {
-  {'1', '4', '7', '0'},
-  {'2', '5', '8', 'F'},
-  {'3', '6', '9', 'E'},
-  {'A', 'B', 'C', 'D'}
-};
-
-byte rowPins[ROWS] = {A0, A1, A2, A3};
-
-byte colPins[COLS] = {A4, A5, 3, 2};
 
 
-Keypad newKeypad = Keypad(makeKeymap(keys), rowPins, colPins, ROWS, COLS);
 
-LiquidCrystal disp (7, 8, 9, 10, 11, 12); //corresponding pins on LCD
-
-
-int i = 0;`
 
 
 
