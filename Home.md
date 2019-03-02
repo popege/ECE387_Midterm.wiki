@@ -41,6 +41,17 @@ The loop() method first welcomes the user and asks the user to enter a password.
 If they do not match, the red LED will light up and the LCD will display that the wrong password was inputted, and the keypad will not be usable for another 30 seconds. 
 
 
+**Total Cost**
+
+4x4 matrix keypad - $3.50 [(link)](https://www.amazon.com/Matrix-Membrane-Switch-Keyboard-Arduino/dp/B01869L9TW/ref=pd_day0_hl_421_6/143-8620697-1689003?_encoding=UTF8&pd_rd_i=B01869L9TW&pd_rd_r=dd2b0c52-3d29-11e9-b080-effca2c605a4&pd_rd_w=49jHm&pd_rd_wg=T4Pus&pf_rd_p=ad07871c-e646-4161-82c7-5ed0d4c85b07&pf_rd_r=8XVQ8CRYHV5YBKWG72YK&psc=1&refRID=8XVQ8CRYHV5YBKWG72YK)
+
+Arduino Uno - $22 [(link)](https://www.mouser.com/ProductDetail/Arduino/A000066?qs=BC3YYPaifMrIue9b%252BHtKQg%3D%3D&gclid=CjwKCAiA8OjjBRB4EiwAMZe6yymwQff0Rh1JbULFDRDQXy_dl7OZUc2rCqFG5UzHFouCRgNubNWduBoC0xYQAvD_BwE)
+
+16x2 LCD - $6.50 [(link)](https://www.amazon.com/SunFounder-Backlight-Raspberry-Character-Background/dp/B071Y6JX3H/ref=sr_1_1_sspa?keywords=16x2+LCD&qid=1551558735&s=gateway&sr=8-1-spons&psc=1)
+
+LEDs (200pcs) - $9.99 
+
+
 
 
 
