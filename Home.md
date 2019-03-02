@@ -34,6 +34,11 @@ The .ino file included in this repository shows a layout I used to create a simp
 
 In addition, I have included a [video](https://www.youtube.com/watch?v=g9EtRbRmWvQ&feature=youtu.be) showing how mine works.
 
+The first lines of code before the setup method are initializing variables such as the number of rows and columns on the keypad, the position of the keypad's press on the LCD, and the 2D array used to layout the actual buttons on the keypad, so that when a specific button is pressed on the keypad, the arduino will send the proper character to the LCD. The password itself is a simple array of 4 characters which can be changed to the user's liking. The setup() method simply activates the LCD, as well as setting the two LEDs to outputs. The setLocked() method is used to determine if the password has been entered correctly.
+
+The loop() method first welcomes the user and asks the user to enter a password. Each time a key is pressed, the arduino displays the key on the LCD in the first position, as well as stores the specific character in an array known as keypadPW. Both the position variable and the keypadPW array are incremented with each keypress until they reach a value of 4. Once the value of 4 is reached, the arduino will compare the keypadPW array to the actual password array to see if they match. If they do match, the green LED will light up and a welcome message will be displayed to the LCD.
+
+If they do not match, the red LED will light up and the LCD will display that the wrong password was inputted, and the keypad will not be usable for another 30 seconds. 
 
 
 
