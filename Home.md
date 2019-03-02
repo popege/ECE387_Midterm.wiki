@@ -49,7 +49,7 @@ Arduino Uno - $22 [(link)](https://www.mouser.com/ProductDetail/Arduino/A000066?
 
 16x2 LCD - $6.50 [(link)](https://www.amazon.com/SunFounder-Backlight-Raspberry-Character-Background/dp/B071Y6JX3H/ref=sr_1_1_sspa?keywords=16x2+LCD&qid=1551558735&s=gateway&sr=8-1-spons&psc=1)
 
-LEDs (200pcs) - $9.99 
+LEDs (200pcs) - $9.99 [(link)](https://www.amazon.com/EDGELEC-200pcs-Emitting-Assorted-Resistors/dp/B077XBFZH9/ref=sr_1_1_sspa?keywords=LEDs&qid=1551558795&s=gateway&sr=8-1-spons&psc=1)
 
 
 
