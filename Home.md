@@ -19,6 +19,7 @@ Here is the general layout of a 4x4 matrix keypad:
 
 
 Under the keypad's surface lies a grid of circuits. Each of the circuits are broken below a certain key. When a key is pressed, a circuit is completed, allowing a small amount of current to flow through the corresponding row and column pins connected to a computer/microcontroller. There are 4 steps required for this to work.
+
 1.) When no pins are pressed at first, the column pins are held at HIGH, and the row pins are held at LOW.
 
 2.) When a button is pressed, the column pin will be pulled to LOW, because the current from the HIGH state column will move to the pin at LOW. 
