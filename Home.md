@@ -51,6 +51,13 @@ Arduino Uno - $22 [(link)](https://www.mouser.com/ProductDetail/Arduino/A000066?
 
 LEDs (200pcs) - $9.99 [(link)](https://www.amazon.com/EDGELEC-200pcs-Emitting-Assorted-Resistors/dp/B077XBFZH9/ref=sr_1_1_sspa?keywords=LEDs&qid=1551558795&s=gateway&sr=8-1-spons&psc=1)
 
+Total: $41.99
+
+
+
+**Other applications?**
+
+Some other ways you could use this would be by integrating a servo motor onto the breadboard as well, so when the password is correctly entered the servo motor would start working, which could possible be used to open a lock on a door. Piezo buzzers or speakers could also be hooked up so when a password is entered incorrectly it tells someone on the opposite side of a door that someone is trying to enter.
 
 
 
