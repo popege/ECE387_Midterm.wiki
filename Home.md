@@ -60,6 +60,16 @@ Total: $41.99
 Some other ways you could use this would be by integrating a servo motor onto the breadboard as well, so when the password is correctly entered the servo motor would start working, which could possible be used to open a lock on a door. Piezo buzzers or speakers could also be hooked up so when a password is entered incorrectly it tells someone on the opposite side of a door that someone is trying to enter.
 
 
+**References**
+
+Learning about the matrix keypad
+http://www.circuitbasics.com/how-to-set-up-a-keypad-on-an-arduino/
+
+Learning about the 16x2 LCD:
+
+https://www.arduino.cc/en/Tutorial/LiquidCrystalDisplay
+
+
 
 
 
